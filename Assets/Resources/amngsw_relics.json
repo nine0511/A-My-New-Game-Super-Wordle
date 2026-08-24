@@ -1,0 +1,137 @@
+{
+  "relics": [
+    {
+      "id": "the_beginning",
+      "displayName": "The Beginning",
+      "description": "Your first wrong guess each stage deals no damage.",
+      "starter": true,
+      "trigger": "GuessEvaluated",
+      "condition": "FirstGuess",
+      "threshold": 1,
+      "effect": "ReduceDamage",
+      "magnitude": 2,
+      "oncePerStage": true
+    },
+    {
+      "id": "perfect_fit",
+      "displayName": "Perfect Fit",
+      "description": "A guess with at least 2 Greens restores 2 HP once per stage.",
+      "trigger": "GuessEvaluated",
+      "condition": "GreenAtLeast",
+      "threshold": 2,
+      "effect": "Heal",
+      "magnitude": 2,
+      "oncePerStage": true
+    },
+    {
+      "id": "almost_there",
+      "displayName": "Almost There",
+      "description": "A guess with 2+ Yellows and no Greens restores 2 HP once per stage.",
+      "trigger": "GuessEvaluated",
+      "condition": "YellowAtLeastNoGreen",
+      "threshold": 2,
+      "effect": "Heal",
+      "magnitude": 2,
+      "oncePerStage": true
+    },
+    {
+      "id": "waste_not",
+      "displayName": "Waste Not",
+      "description": "Discover 3+ new Gray letters in one guess to restore 2 HP.",
+      "trigger": "GuessEvaluated",
+      "condition": "NewGrayAtLeast",
+      "threshold": 3,
+      "effect": "Heal",
+      "magnitude": 2,
+      "oncePerStage": true
+    },
+    {
+      "id": "quick_thinker",
+      "displayName": "Quick Thinker",
+      "description": "Clear a stage in 2 guesses or fewer to restore 3 HP.",
+      "trigger": "StageCleared",
+      "condition": "GuessAtMost",
+      "threshold": 2,
+      "effect": "Heal",
+      "magnitude": 3,
+      "oncePerStage": true
+    },
+    {
+      "id": "thick_skin",
+      "displayName": "Thick Skin",
+      "description": "Every wrong guess deals 1 less damage.",
+      "trigger": "GuessEvaluated",
+      "condition": "IncorrectGuess",
+      "threshold": 1,
+      "effect": "ReduceDamage",
+      "magnitude": 1,
+      "oncePerStage": false
+    },
+    {
+      "id": "vowel_compass",
+      "displayName": "Vowel Compass",
+      "description": "Test 3+ new vowels in one guess to restore 2 HP.",
+      "trigger": "GuessEvaluated",
+      "condition": "NewVowelAtLeast",
+      "threshold": 3,
+      "effect": "Heal",
+      "magnitude": 2,
+      "oncePerStage": true
+    },
+    {
+      "id": "consonant_scout",
+      "displayName": "Consonant Scout",
+      "description": "Test 4+ new consonants in one guess to restore 2 HP.",
+      "trigger": "GuessEvaluated",
+      "condition": "NewConsonantAtLeast",
+      "threshold": 4,
+      "effect": "Heal",
+      "magnitude": 2,
+      "oncePerStage": true
+    },
+    {
+      "id": "echo_chamber",
+      "displayName": "Echo Chamber",
+      "description": "A guess repeating 2+ letters restores 1 HP once per stage.",
+      "trigger": "GuessEvaluated",
+      "condition": "DuplicateAtLeast",
+      "threshold": 2,
+      "effect": "Heal",
+      "magnitude": 1,
+      "oncePerStage": true
+    },
+    {
+      "id": "lucky_break",
+      "displayName": "Lucky Break",
+      "description": "A guess with exactly 1 Green restores 1 HP once per stage.",
+      "trigger": "GuessEvaluated",
+      "condition": "ExactGreen",
+      "threshold": 1,
+      "effect": "Heal",
+      "magnitude": 1,
+      "oncePerStage": true
+    },
+    {
+      "id": "gray_area",
+      "displayName": "Gray Area",
+      "description": "Discover 2+ new Gray letters to reduce that guess's damage by 1.",
+      "trigger": "GuessEvaluated",
+      "condition": "NewGrayAtLeast",
+      "threshold": 2,
+      "effect": "ReduceDamage",
+      "magnitude": 1,
+      "oncePerStage": true
+    },
+    {
+      "id": "double_take",
+      "displayName": "Double Take",
+      "description": "Repeat a letter to reduce that guess's damage by 1 once per stage.",
+      "trigger": "GuessEvaluated",
+      "condition": "DuplicateAtLeast",
+      "threshold": 1,
+      "effect": "ReduceDamage",
+      "magnitude": 1,
+      "oncePerStage": true
+    }
+  ]
+}
